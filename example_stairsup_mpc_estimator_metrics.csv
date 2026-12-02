@@ -1,0 +1,23 @@
+Metric,MPC + estimator,MPC (no estimator),Difference,Change [%]
+RMSE hip [deg],0.703,1.364,-0.66,-48.428
+RMSE knee [deg],2.045,3.97,-1.925,-48.482
+Coord. error mean [deg],1.485,3.349,-1.864,-55.664
+Coord. error max [deg],6.683,10.598,-3.915,-36.94
+Torque RMS hip [Nm],36.22,34.881,1.338,3.837
+Torque RMS knee [Nm],6.902,6.059,0.842,13.901
+Mean positive power [W],35.165,29.693,5.473,18.431
+Sat. time [%],0.0,0.0,0.0,
+State-bound violation [%],0.0,0.0,0.0,
+Peak contact force [N],149.436,104.674,44.762,42.764
+Obstacle/riser contact [%],0.0,0.0,0.0,
+Abs. mean bias hip [deg],0.21,0.378,-0.168,-44.479
+Abs. mean bias knee [deg],0.696,0.717,-0.021,-2.907
+Coord. error P95 [deg],5.104,8.728,-3.624,-41.519
+First-cycle RMSE [deg],1.316,3.685,-2.369,-64.296
+Last-cycle RMSE [deg],1.906,4.569,-2.663,-58.285
+Torque rate RMS [Nm/s],652.391,569.111,83.279,14.633
+Disturbance RMS hip [Nm],9.508,4.993,4.515,90.435
+Disturbance RMS knee [Nm],3.355,2.977,0.378,12.691
+Unexplained disturbance RMS [Nm],3.746,5.813,-2.067,-35.555
+Solve time mean [ms],0.341,0.352,-0.012,-3.279
+Solve time max [ms],0.99,0.718,0.272,37.794
